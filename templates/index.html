@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="theme-dark">
+  <div class="ambient-bg"></div>
+
+  <div class="app">
+    <div class="calculator">
+      <div class="calc-header">
+        <span class="calc-title">Premium Calculator</span>
+        <div class="header-actions">
+          <button class="btn-icon" id="themeBtn" title="Cycle themes">🎨</button>
+          <button class="btn-icon" id="sciBtn" title="Toggle scientific mode">f(x)</button>
+          <button class="btn-icon" id="historyBtn" title="Toggle history">📋</button>
+        </div>
+      </div>
+
+      <div class="display">
+        <div class="expression-preview" id="expression"></div>
+        <div class="result" id="result">0</div>
+      </div>
+
+      <div class="sci-buttons" id="sciButtons"></div>
+      <div class="buttons" id="buttons"></div>
+
+      <div class="calc-footer">
+        <span id="modeIndicator">Basic</span>
+        <span class="angle-indicator" id="angleIndicator">DEG</span>
+      </div>
+    </div>
+
+    <div class="history hidden" id="history">
+      <div class="history-header">
+        <span>History</span>
+        <div class="history-actions">
+          <button class="btn-icon btn-icon-sm" id="clearHistoryBtn" title="Clear history">✕</button>
+        </div>
+      </div>
+      <div class="history-list" id="historyList">
+        <div class="history-empty">No calculations yet</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
